@@ -1,0 +1,8 @@
+{
+  "name": "Data.Hive",
+  "description": "Backend descentralizado DePIN e orquestrador inteligente que gerencia GPUs em uma sub-rede fechada com telemetria de IA em tempo real, clima, rede elétrica e divisão inteligente de cargas de trabalho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
